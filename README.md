@@ -2,7 +2,7 @@
 
 ## Overview
 
-Replica is an AI-powered GitHub repository assistant that analyzes repositories, generates professional README documentation, and helps investigate bugs and errors by providing actionable fix suggestions.
+Replica is an AI-powered GitHub README Generator that analyzes repositories, generates professional README documentation, and helps investigate bugs and errors by providing actionable fix suggestions.
 
 ## Features
 
